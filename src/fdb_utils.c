@@ -299,6 +299,7 @@ fdb_err_t _fdb_flash_erase(fdb_db_t db, uint32_t addr, size_t size)
 fdb_err_t _fdb_flash_write(fdb_db_t db, uint32_t addr, const void *buf, size_t size, bool sync)
 {
     fdb_err_t result = FDB_NO_ERR;
+    (void)sync;
 
     if (db->file_mode) {
 #ifdef FDB_USING_FILE_MODE
